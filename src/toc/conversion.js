@@ -1,6 +1,8 @@
+// Canonical: Omo-Koda2/aether-economy/conversion.js
+// This file is an absorbed duplicate. Do not modify — update the canonical source instead.
 /**
  * Swibe ToC Conversion Engine — Phase 7: Burn Conversions
- * 
+ *
  * Rules:
  * 1. Dopamine → Synapse (one-way, exactly 10:1)
  * 2. Swibe handles the logic, but the actual balance change 

@@ -1,7 +1,9 @@
+// Canonical: Omo-Koda2/aether-economy/token.js
+// This file is an absorbed duplicate. Do not modify — update the canonical source instead.
 /**
  * Swibe ToC Token Definitions — Phase 7: Tokenomics
  * Agent-layer tokens: Dopamine/ToC-D (internal), Synapse/ToC-S (commerce)
- * 
+ *
  * Rules:
  * 1. Minted ONLY by ỌSỌVM at agent birth (triggered by AIO).
  * 2. Swibe handles post-birth conversion logic only.

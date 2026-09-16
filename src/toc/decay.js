@@ -1,3 +1,5 @@
+// Canonical: Omo-Koda2/aether-economy/decay.js
+// This file is an absorbed duplicate. Do not modify — update the canonical source instead.
 /**
  * ToC Dopamine Decay Engine
  * Exactly 1% daily decay on Dopamine (ToC-D) balances.
