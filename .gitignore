@@ -19,3 +19,6 @@ web-playground-legacy/
 shared_state/
 openclaw-out/
 swibe_out_debug.js
+
+# scan scratch output
+audit-*.json
