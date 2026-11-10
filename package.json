@@ -23,7 +23,7 @@
     "lint": "eslint src/",
     "format": "prettier --write src/",
     "roadmap": "node src/roadmap-cli.js",
-    "postinstall": "node scripts/postinstall.js"
+    "postinstall": "node scripts/postinstall.cjs"
   },
   "keywords": [
     "agents",
